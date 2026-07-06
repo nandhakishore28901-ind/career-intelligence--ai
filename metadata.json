@@ -1,0 +1,6 @@
+{
+  "name": "Career Intelligence AI",
+  "description": "AI-powered career analytics, dashboards, resumes, skill gaps, and job recommendation assistant for students and graduates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
